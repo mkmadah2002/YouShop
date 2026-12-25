@@ -1,0 +1,15 @@
+{
+    "name": "youcode/you-shop",
+    "autoload": {
+        "psr-4": {
+            "app\\" : "./"
+        }
+    },
+    "authors": [
+        {
+            "name": "mohamed el mokhtar",
+            "email": "mmadah352@gmail.com"
+        }
+    ],
+    "require": {}
+}
